@@ -3,6 +3,9 @@
 The gate: /output/entry.txt must be UTF-8 text of 1 to 900 characters,
 not only white space. The text below is fixed, so every run writes the
 same bytes.
+
+Second revision: documentation only; the 547-character entry text is
+unchanged, word for word.
 """
 
 import os
